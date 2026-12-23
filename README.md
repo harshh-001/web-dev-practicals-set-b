@@ -5,7 +5,7 @@
 **Course:** Web Development: HTML, CSS, and JavaScript  
 **Course Code:** RU-100-01-00002-V2  
 **Student Name:** Paawan Prashun  
-**Program:** B.Tech Computer Science and Engineering (CSE Core) – Section 1M  
+**Program:** B.Tech Computer Science and Engineering (CSE Core) – Section A1  
 
 ## Repository Structure
 
