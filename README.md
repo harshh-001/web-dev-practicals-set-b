@@ -6,7 +6,7 @@
 **Course Code:** RU-100-01-00002-V2  
 **Student Name:** Paawan Prashun  
 **ERP:** RU-26-00891  
-**Program:** B.Tech Computer Science and Engineering (CSE Core) – Section A1  
+**Program:** B.Tech Computer Science and Engineering (CSE AIML) – Section A1  
 
 ## Repository Structure
 
